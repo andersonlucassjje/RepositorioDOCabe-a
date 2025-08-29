@@ -1,0 +1,55 @@
+/* Fontes e estilo base */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f8fb;
+  color: #222;
+  transition: font-size 0.3s ease;
+}
+
+h1, h2, h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1px;
+}
+
+/* Paleta personalizada */
+:root {
+  --cor-primaria: #1B5E20;   /* Verde escuro */
+  --cor-secundaria: #FBC02D; /* Amarelo dourado */
+}
+
+header {
+  background: linear-gradient(90deg, var(--cor-primaria), var(--cor-secundaria));
+  color: white;
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: var(--cor-secundaria);
+  border: none;
+  color: #1B1B1B;
+}
+
+.btn-primary:hover {
+  background-color: #e5a300;
+  color: white;
+}
+
+/* Formulário */
+.formulario {
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Imagens animadas */
+img:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
